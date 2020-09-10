@@ -1,0 +1,1 @@
+Рабочая версия веб-валлета: http://vdska.wellbeing.su:34734; http://totoha.wellbeing.su
