@@ -1,1 +1,1 @@
-Рабочая версия веб-валлета: http://vdska.wellbeing.su:34734; http://totoha.wellbeing.su:34734
+Рабочая версия веб-валлета: http://vdska.wellbeing.su:34734; http://totoha.wellbeing.su:34734 &copy; 2020 WellBeing Network.
